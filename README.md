@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nimesha Somathilaka</h1>
+<h1 align="center">Hii, I'm Nimesha Somathilaka</h1>
 <h3 align="center">A passionate Full-Stack Web & Mobile Developer</h3>
 
 <p align="center">
@@ -70,17 +70,20 @@ I am a final-year **Computer Engineering undergraduate** at the University of Pe
 
 ### 🚀 Featured Projects
 
-🔹 **[PlantPulse – Smart Hydroponic Monitoring System](https://github.com/cepdnaclk/e20-3yp-Monitoring-and-controlling-soilless-agricultural-plantations)** *React Native, Firebase, Cloudinary, IoT (ESP32/MQTT)* > A mobile application designed to monitor and control hydroponic farms. Features real-time sensor data visualization (temperature, humidity, pH, EC) and custom UI/UX design to optimize water and nutrient management.
+🔹 **[PlantPulse – Smart Hydroponic Monitoring System](https://github.com/cepdnaclk/e20-3yp-Monitoring-and-controlling-soilless-agricultural-plantations)** *React Native, Firebase, Cloudinary, IoT (ESP32/MQTT)* 
+> A mobile application designed to monitor and control hydroponic farms. Features real-time sensor data visualization (temperature, humidity, pH, EC) and custom UI/UX design to optimize water and nutrient management.
 
-🔹 **[Improving Neural Network Performance using Random Projection](https://github.com/cepdnaclk/Impact-of-Hybrid-Structured-Random-Projections-on-GNN-Performance)** *Machine Learning, Graph Neural Networks, Python* > My final year research project designing a hybrid Graph Neural Network architecture. It integrates node features into the FastRP framework without training overhead to optimize network embeddings.
+🔹 **[Improving Neural Network Performance using Random Projection](https://github.com/cepdnaclk/Impact-of-Hybrid-Structured-Random-Projections-on-GNN-Performance)** *Machine Learning, Graph Neural Networks, Python* 
+> My final year research project designing a hybrid Graph Neural Network architecture. It integrates node features into the FastRP framework without training overhead to optimize network embeddings.
 
-🔹 **[OASIS – Teledentistry Mobile Application](https://github.com/Oral-Cavity-Research/OCR-mobile-app)**  
-*Flutter, Spring Boot, MongoDB*  
+🔹 **[OASIS – Teledentistry Mobile Application](https://github.com/Oral-Cavity-Research/OCR-mobile-app)** *Flutter, Spring Boot, MongoDB*  
 > A mobile application extending the OASIS web platform to support remote dental consultations. Enables teleconsultations, patient entry management, and secure medical record storage. Designed UI screens and user flows in Figma and implemented key frontend components using Flutter with a focus on usability and responsiveness, while collaborating on backend integration with Spring Boot services.
 
-🔹 **[Mini Task Management System](https://github.com/Nimesha-Thathsarani/Mini-Task-Management-Website)** *Next.js, Spring Boot, MySQL* > A full-stack task management platform allowing users to organize, filter, and manage priorities efficiently, featuring a responsive frontend and a secure Spring Boot backend.
+🔹 **[Mini Task Management System](https://github.com/Nimesha-Thathsarani/Mini-Task-Management-Website)** *Next.js, Spring Boot, MySQL* 
+> A full-stack task management platform allowing users to organize, filter, and manage priorities efficiently, featuring a responsive frontend and a secure Spring Boot backend.
 
-🔹 **[Note-Taking Web Application](https://github.com/Nimesha-Thathsarani/NoteTaking-Website)** *MERN Stack (MongoDB, Express, React, Node.js), Redis (Upstash)* > A scalable, responsive web application for managing personal notes. Engineered with performance and security in mind, including implemented API rate limiting using Upstash Redis.
+🔹 **[Note-Taking Web Application](https://github.com/Nimesha-Thathsarani/NoteTaking-Website)** *MERN Stack (MongoDB, Express, React, Node.js), Redis (Upstash)* 
+> A scalable, responsive web application for managing personal notes. Engineered with performance and security in mind, including implemented API rate limiting using Upstash Redis.
 
 *(Click the project names to view the repositories!)*
 
